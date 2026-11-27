@@ -6,8 +6,8 @@
 function love.conf(t)
     t.title = "Game1"          -- 視窗標題（寫在專案層也有效）
     t.window.title = "Game1 教學"
-    t.window.width = 640       -- 視窗寬（像素）
-    t.window.height = 360      -- 視窗高（像素）
+    t.window.width = 1280       -- 視窗寬（像素）
+    t.window.height = 768      -- 視窗高（像素）
     t.window.resizable = false -- 不讓視窗被拖曳縮放，座標才不会跑掉
     t.console = true           -- Windows 上同時開控制台，print 與錯誤訊息看得到
 end
