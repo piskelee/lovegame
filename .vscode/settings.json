@@ -8,6 +8,7 @@
     },
     "Lua.workspace.checkThirdParty": false,
     "Lua.diagnostics.disable": [
-        "duplicate-set-field"
+        "duplicate-set-field",
+        "undefined-global"
     ]
 }
